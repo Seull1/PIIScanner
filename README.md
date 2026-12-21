@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36650435/README.md)
-[README.md](https://github.com/user-attachments/files/36650154/README.md)<p align="center">
+
   <img src="docs/icon.png" width="96" alt="PIIScanner 아이콘">
 </p>
 <h1 align="center">PIIScanner · 개인정보 파일 검출기</h1>
