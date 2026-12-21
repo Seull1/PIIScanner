@@ -3,13 +3,6 @@
   <img src="docs/icon.png" width="96" alt="PIIScanner 아이콘">
 </p>
 
-<h1 align="center">PIIScanner · 개인정보 파일 검출기</h1>
-
-<p align="center">
-  데스크톱 PC 안에 남아 있는 개인정보 파일을 찾아 목록으로 보여 주는 윈도우 프로그램입니다.<br>
-  업무 후 지우지 않고 남은 데이터 파일(txt · csv · dat · 엑셀 등)을 점검하고 정리하는 용도로 만들었습니다.
-</p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/version-1.1.0-2f6fed" alt="version">
   <img src="https://img.shields.io/badge/python-3.8%2B-1b2a4a" alt="python"><p align="center">
