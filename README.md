@@ -2,13 +2,6 @@
 [README.md](https://github.com/user-attachments/files/36650154/README.md)<p align="center">
   <img src="docs/icon.png" width="96" alt="PIIScanner 아이콘">
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.0-2f6fed" alt="version">
-  <img src="https://img.shields.io/badge/python-3.8%2B-1b2a4a" alt="python"><p align="center">
-  <img src="docs/icon.png" width="96" alt="PIIScanner 아이콘">
-</p>
-
 <h1 align="center">PIIScanner · 개인정보 파일 검출기</h1>
 
 <p align="center">
