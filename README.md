@@ -1,4 +1,4 @@
-
+<p>
   <img src="docs/icon.png" width="96" alt="PIIScanner 아이콘">
 </p>
 <h1 align="center">PIIScanner · 개인정보 파일 검출기</h1>
